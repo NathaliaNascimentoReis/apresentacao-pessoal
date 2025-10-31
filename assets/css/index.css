@@ -41,11 +41,12 @@ body.escuro {
     margin-left: 20px;
 }
 
-.botao-modos {
+#botao-modos {
     position: absolute;
-    width: 120px;
+    width: 220px;
     height: 30px;
     border-radius: 15px;
+    font-size: 20px;
     margin-left: 900px;
     margin-top: 15px;
 }
@@ -76,21 +77,18 @@ body.escuro {
 }
 
 .habilidades-e-sobre {
-    display: flex;
-    flex-direction: space-between;
     color: white;
+    display: flex;
     justify-content: center;
-    align-content: center;
-    margin-top: 10px;
-    margin-right: 5%;
+    margin: 20px;
+    gap: 20px;
 }
 
 .sobre-mim {
     width: 50%;
-    height: 150px;
     border-radius: 10px;
     background-color: #496294;
-    margin-left: 20px;
+    align-content: center;
 }
 
 .habilidades {
@@ -98,14 +96,56 @@ body.escuro {
     height: 150px;
     border-radius: 10px;
     background-color: #496294;
-    margin-left: 10px;
+    align-content: center;
+}
+
+.titulo-habilidades, .titulo-sobre-mim {
+    font-size: 22px;
+}
+
+.texto-habilidades, .texto-sobre-mim {
+    font-size: 18px;
+}
+
+.texto-habilidades {
+    padding: 5px;
 }
 
 .contato {
+    display: flex;
+    flex-direction: column;
     width: 70%;
-    height: 50px;
+    height: 90px;
     background-color: #2A4274;
-    margin-top: 10px;
-    justify-content: center;
+    color: white;
+    border-radius: 10px;
+    justify-self: center;
+    margin: 20px;
+    gap: 3px;
+    align-items: center;
+}
+
+.titulo-contato {
+    font-size: 18px;
+    margin-top: 5.3%;
+}
+
+.footer {
+    width: 100%;
+    height: 40px;
+    background-color: #708BAF;
+    justify-self: center;
+    align-content: center;
+}
+
+.texto-footer {
+    font-size: 20px;
+    font-weight: 1;
+    color: white;
+}
+
+.meios-de-contato{
+    display: flex;
+    flex-direction: column;
     align-items: center;
 }
