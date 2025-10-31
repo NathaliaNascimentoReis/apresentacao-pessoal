@@ -83,20 +83,29 @@ body.escuro {
     align-content: center;
     margin-top: 10px;
     margin-right: 5%;
-    gap: 10px;
 }
 
 .sobre-mim {
     width: 50%;
-    height: 100px;
+    height: 150px;
+    border-radius: 10px;
     background-color: #496294;
     margin-left: 20px;
 }
 
 .habilidades {
     width: 50%;
-    height: 100px;
+    height: 150px;
+    border-radius: 10px;
     background-color: #496294;
     margin-left: 10px;
 }
 
+.contato {
+    width: 70%;
+    height: 50px;
+    background-color: #2A4274;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+}
